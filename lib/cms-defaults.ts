@@ -12,9 +12,9 @@ const serviceLandingPages = [...servicesA, ...servicesB];
 
 const SITE_URL = "https://serdivanreklamajansi.com";
 const EMAIL = "info@serdivanreklamajansi.com";
-const PHONE_DISPLAY = "0551 614 54 54";
-const PHONE_E164 = "+905516145454";
-const WHATSAPP = "905516145454";
+const PHONE_DISPLAY = "0501 614 54 54";
+const PHONE_E164 = "+905016145454";
+const WHATSAPP = "905016145454";
 const AREAS_TEXT = "Serdivan, Adapazarı, Erenler ve Sakarya";
 
 function withBlogDefaults(posts: BlogPostContent[]): BlogPost[] {
