@@ -29,4 +29,4 @@ BASLIK: Google Reklam Uzmanı: Kendiniz mi Yönetmeli, Uzmana mı Vermeli? (Saka
   - `npm run build`: başarılı
   - `benzerlik.py`: TEMİZ, en yüksek değer 0.003
 - **Yayını engellemeyen not:** SSS 4'ün cevabı 82 kelime; rehber 40-80 kelime istiyor.
-- **İnsan gerekli:** content/ajan/sakarya-sosyal-medya-ajansiyla-calismak.json dosyasında eski telefon 0531 633 95 96 duruyor. Doğrusu 0501 614 54 54.
+- **Ek düzeltme (site sahibinin isteğiyle, 2026-12-11):** content/ajan/sakarya-sosyal-medya-ajansiyla-calismak.json kapanışındaki eski telefon 0531 633 95 96, doğru numara 0501 614 54 54 ile değiştirildi (lib/cms-defaults.ts ve lib/contact.ts'teki numara). Yalnızca bu numara değişti; slug ve diğer metin aynı. ajan-kontrol.mjs: "1983 kelime, kontroller temiz".
