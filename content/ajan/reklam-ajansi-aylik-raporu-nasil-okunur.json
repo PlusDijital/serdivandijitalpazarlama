@@ -1,0 +1,93 @@
+{
+  "slug": "reklam-ajansi-aylik-raporu-nasil-okunur",
+  "title": "Reklam Ajansınızın Aylık Raporu Nasıl Okunur? Sakarya'daki İşletmeler İçin Satır Satır Rehber",
+  "metaTitle": "Reklam Ajansı Raporu Nasıl Okunur? | Sakarya Rehberi",
+  "metaDescription": "Ajansın aylık Google Ads ve Instagram reklam raporunda hangi satıra bakılır? Dönüşüm, sonuç ve maliyet satırlarını kendi kayıtlarınızla nasıl eşleştirirsiniz?",
+  "excerpt": "Ay sonunda ajanstan gelen PDF'te onlarca rakam var, ama hangisi işinize yarıyor? Google Ads ve Meta raporundaki satırları tek tek açıklıyor, rapordaki müşteri sayısını kendi defterinizle nasıl karşılaştıracağınızı ve ajansa hangi soruları soracağınızı anlatıyoruz.",
+  "date": "22 Aralık 2026",
+  "readTime": "9 dk",
+  "category": "Reklam",
+  "intro": "Sakarya'da bir reklam ajansıyla çalışıyorsanız ay sonunda size grafikler, yüzdeler ve İngilizce kısaltmalarla dolu bir rapor gelir. Bu raporun size söylemesi gereken tek şey var: Reklama harcanan para karşılığında işletmenize kaç kişi ulaştı ve bu kişilerin her biri kaça geldi.\n\nBu yazı ajans seçmeyi değil, seçtiğiniz ajansın Google Ads ve Instagram/Facebook (Meta) raporunu okumayı ve doğrulamayı anlatıyor. Tanımları Google Ads Yardım Merkezi'nden ve Meta'nın reklam ölçüm tanımlarından aldık; sektör ortalaması ya da \"ideal\" rakam vermiyoruz, çünkü sizin için doğru ölçü kendi kasanızdır.",
+  "summary": "Ajansınızın aylık reklam raporunda önce işletmenize gelen arama, WhatsApp mesajı, form, randevu ya da satış sayısına ve bunların her birinin maliyetine bakın. Gösterim, erişim, tıklama ve beğeni ara metriktir. Google Ads'te \"Dönüşümler\" ve \"Maliyet / dönş.\", Meta'da \"Sonuçlar\" ve \"Sonuç başına maliyet\" satırlarını kendi defterinizdeki müşteri sayısıyla karşılaştırın.",
+  "primaryKeyword": "sakarya reklam ajansı",
+  "secondaryKeywords": [
+    "sakarya dijital reklam ajansı",
+    "sakarya reklam ajansları",
+    "reklam ajansı raporu",
+    "google ads raporu nasıl okunur",
+    "instagram reklam sonuçları nasıl okunur"
+  ],
+  "relatedServiceSlug": "serdivan-dijital-pazarlama-ajansi",
+  "sections": [
+    {
+      "heading": "Aylık raporda ilk bakmanız gereken satır hangisi?",
+      "body": "İlk bakacağınız satır, reklamdan işletmenize gelen arama, WhatsApp mesajı, form, randevu ya da satış sayısı ve bunların her birinin maliyetidir. Raporun geri kalanı bu satırı açıklamak için vardır.\n\nBu satırı üç rakam olarak düşünün:\n\n- Toplam harcama: Bu ay reklam platformuna ödenen tutar.\n- İşe yarayan işlem sayısı: Arama, mesaj, form, randevu ya da satış; işletmenizin reklamdan beklediği şey neyse o.\n- Birim maliyet: Harcamanın bu sayıya bölünmesi.\n\nRapor bu üçlüyü ilk sayfada vermiyorsa ya da birkaç sayfa grafikten sonra veriyorsa, ajansa ilk sorunuz \"Bu ay bize kaç arama, mesaj ya da form geldi ve her biri kaça geldi?\" olmalı. Rakamın yüksek ya da düşük olduğuna karar vermek için sektör ortalamasına değil, kendi işletmenizin bir müşteriden kazandığı paraya bakın."
+    },
+    {
+      "heading": "Gösterim, erişim, tıklama, beğeni: hangisi ara metrik, hangisi sonuç?",
+      "body": "Gösterim, erişim, tıklama ve beğeni ara metriktir; size reklamın kaç kişinin önüne çıktığını söyler, işletmenize kaç müşteri geldiğini söylemez. Meta'nın reklam ölçüm tanımlarına göre bu terimler şöyle okunur:\n\n- Gösterim: Reklamlarınızın ekranda görünme sayısı. Aynı kişi reklamı üç kez gördüyse üç gösterim sayılır.\n- Erişim: Reklamınızı en az bir kez gören hesap sayısı. Aynı kişinin tekrar görmeleri erişimi artırmaz. Meta bu ölçümü tahmini olarak işaretler.\n- Sıklık: Bir kişinin reklamı ortalama kaç kez gördüğü; gösterimlerin erişime bölünmesiyle bulunur, bu da tahmini bir ölçümdür.\n- Tıklama: Reklama dokunma ya da tıklama sayısı. Tıklayan kişi henüz aramamış, yazmamış ya da gelmemiştir.\n- Beğeni ve etkileşim: Reklamın ilgi çektiğini gösterir; kasaya yansıdığını göstermez.\n\nAra metrikler işe yaramaz demek değildir. Bir sorunun yerini gösterirler: Sıklık yükselirken tıklama düşüyorsa aynı kişiler aynı reklamı tekrar tekrar görüyor olabilir. Ama rapor yalnızca bu satırlardan oluşuyorsa başarıyı ölçmüyor, yalnızca hareketi ölçüyordur."
+    },
+    {
+      "heading": "Google Ads raporunda hangi satırlar sizi ilgilendirir?",
+      "body": "Google Ads raporunda sizi en çok ilgilendiren satırlar Dönüşümler, Maliyet / dönş. ve arama terimleridir. Google Ads Yardım Merkezi'ne göre dönüşüm, reklam performansını ölçmek için kullanılan bir işlemdir. Sizin hesabınızda bu işlem telefon araması, form gönderimi ya da satın alma olabilir. Rapordaki dönüşüm rakamı, hesapta neyin dönüşüm olarak kurulduğu kadar doğrudur.\n\n- Dönüşümler: Google Ads Yardım Merkezi'ne göre bu sütun yalnızca birincil olarak işaretlenen işlemleri sayar. Asıl bakmanız gereken sayı budur.\n- Tüm dönş.: Birincil ve ikincil işlemleri, ayrıca görüntüleme sonrası dönüşüm gibi başka kaynakları da içerir. Bu yüzden Dönüşümler sütunundan büyük görünür; ikisinin aynı şeymiş gibi sunulmaması gerekir.\n- Maliyet / dönş.: Toplam maliyetin Dönüşümler sayısına bölünmesidir, yani bir dönüşümün ortalama maliyeti.\n- Dönş. oranı: Reklam etkileşimlerinin ne kadarının dönüşüme döndüğünü yüzde olarak gösterir.\n\nArama terimleri raporu, reklamınızın hangi gerçek aramalarda çıktığını gösterir. Örneğin Serdivan'daki bir diş kliniğinin reklamı \"diş hekimi iş ilanı\" gibi iş arayan birinin aramasında çıkıyorsa, bu tıklamalar hasta getirmez. Google Ads Yardım Merkezi bu raporun alakasız aramaları bulup negatif anahtar kelime eklemeye yaradığını, ancak gizlilik nedeniyle düşük hacimli bazı aramaların listede görünmediğini belirtir. Liste eksik olsa da ayda bir göz atmaya değer.\n\nBir de tarih ayrıntısı var: Google Ads Yardım Merkezi'ne göre ana dönüşüm sütunları dönüşümün gerçekleştiği güne değil, reklama tıklanan güne yazılır ve raporlama 24-48 saat gecikebilir. Ayın son günlerinin rakamı bu yüzden rapor kesildikten sonra değişebilir."
+    },
+    {
+      "heading": "Meta reklam raporunda \"Sonuçlar\" sütunu neyi sayıyor?",
+      "body": "Meta raporundaki \"Sonuçlar\" sütunu müşteri sayısı değildir; kampanyada seçilen hedefe göre ne sayılıyorsa onu gösterir. Meta'nın tanımına göre sonuç, reklamın seçtiğiniz hedef ve ayarlara göre bir çıktı elde etme sayısıdır. Meta'nın kendi örneğinde hedef Sayfa tanıtımıysa sayılan şey Sayfa beğenileridir.\n\nBu yüzden aynı \"Sonuçlar\" kelimesi her kampanyada başka bir şeyi anlatabilir:\n\n- Mesaj hedefli kampanyada sonuç, başlatılan sohbet olabilir. Sohbet açan herkes rezervasyon yapmaz.\n- Trafik hedefli kampanyada sonuç, bağlantıya tıklama ya da sayfa görüntüleme olabilir.\n- Etkileşim hedefli kampanyada sonuç, beğeni ya da yorum olabilir.\n\nSonuç başına maliyet (Meta'nın Türkçe arayüzünde \"sonuç başına ücret\" olarak da geçebilir), seçilen tarih aralığındaki harcamanın sonuç sayısına bölünmesiyle bulunan ortalama maliyettir. Meta harcanan tutarı ve erişimi de tahmini ölçüm olarak işaretler; faturadaki tutarla küçük farklar görmeniz bu yüzden şaşırtıcı değildir.\n\nRaporda sohbet sayısı yüksek ama dükkâna gelen yoksa, sorun çoğu zaman rapordan çok mesajdan sonraki adımdadır; bunu Instagram reklamının mesaj getirip müşteri getirmemesi üzerine yazdığımız yazıda ayrıca ele aldık."
+    },
+    {
+      "heading": "Google ve Meta raporundaki rakamlar neden toplanamaz?",
+      "body": "Google ve Meta raporundaki müşteri sayılarını toplamak çoğu zaman gerçekte gelenden büyük bir rakam verir, çünkü iki platform dönüşümü farklı kurallarla sayar ve aynı kişi iki raporda da görünebilir.\n\nGoogle Ads Yardım Merkezi, Talep Yaratma kampanyalarını anlatan sayfasında, diğer platformların görüntüleme sonrası dönüşümleri, yani reklamı görüp tıklamadan sonradan işlem yapan kişileri raporlarında sıklıkla öne çıkardığını, Google'ın ise bunları ana Dönüşümler sütununda varsayılan olarak saymadığını belirtir. İlişkilendirme yöntemleri, yani bir müşterinin hangi reklama yazılacağına dair kurallar da platformdan platforma değişir.\n\nPratikte şöyle olur: Bir kişi Instagram'da reklamınızı görür, birkaç gün sonra Google'da işletmenizin adını arar ve reklamınıza tıklayıp sizi arar. Bu kişi Meta raporunda bir sonuç, Google raporunda bir dönüşüm olarak görünebilir; ama kasanıza tek bir müşteri olarak girer.\n\nBu yüzden iki raporu toplamak yerine her birini ayrı okuyun, toplam başarıyı da kendi kaydınızdaki müşteri sayısıyla ölçün."
+    },
+    {
+      "heading": "Rapordaki rakamı kendi kayıtlarınızla nasıl eşleştirirsiniz?",
+      "body": "En sağlam yöntem, raporla aynı tarih aralığını kapsayan tek sayfalık bir defter tutmaktır: tarih, kanal (telefon, WhatsApp, Instagram mesajı, form, kapıdan gelen), müşterinin sizi nereden bulduğu ve sonuç (randevu, rezervasyon, satış, vazgeçti). Ay sonunda rapordaki satırı bu deftere koyup bakarsınız.\n\nAşağıdaki dört senaryo tamamen örnektir; gerçek bir işletmeyi ya da rakamı anlatmaz, yalnızca hangi satırın hangi kayıtla karşılaştırılacağını gösterir.\n\n- Örnek: Serdivan'da bir kafe, Instagram'da mesaj hedefli reklamla rezervasyon topluyor. Meta raporundaki sonuç, başlatılan sohbet sayısıdır. Defterde bakılacak şey, bu sohbetlerden kaçının rezervasyona ve kaçının gerçekten gelen masaya döndüğüdür.\n- Örnek: Bir diş kliniği Google Ads arama reklamıyla telefon ve form topluyor. Google raporundaki dönüşüm, arama ya da form gönderimidir. Randevu listesine \"bizi nereden buldunuz\" sütunu eklenirse rapordaki sayıyla gerçek randevu yan yana konabilir.\n- Örnek: Bir emlak ofisi hem form hem telefon alıyor. Formların bir kısmı gerçekten ev arayan kişi, bir kısmı ilan soran ya da yanlış bölgeden gelen talep olabilir. Defterde nitelikli ve niteliksiz talep diye iki sütun açmak, rapordaki tek rakamı anlamlı hâle getirir.\n- Örnek: Bir kurs merkezi form doldurtan reklam veriyor. Rapordaki dönüşüm ön kayıttır; kesin kayıt ayrı sayılmazsa reklamın gerçek etkisi görünmez.\n\nİki sayı arasında fark olması doğaldır; önemli olan farkın her ay aşağı yukarı aynı oranda kalıp kalmadığı ve ajansın bunu açıklayabilmesidir."
+    },
+    {
+      "heading": "Rakamları ajansa sormadan kendiniz nasıl kontrol edersiniz?",
+      "body": "Reklam hesabı sizin adınıza açıldıysa rakamlara ajansa sormadan, kendi erişiminizle bakabilirsiniz. Google Ads Yardım Merkezi'ne göre hesapta Yalnızca e-posta, Faturalandırma, Salt okuma, Standart ve Yönetici olmak üzere erişim düzeyleri vardır. Salt okuma erişimi kampanyaları görmeye ve rapor almaya izin verir, düzenlemeye izin vermez. Kendinize ya da muhasebeyle ilgilenen bir çalışanınıza bu erişimi tanımlayarak yanlışlıkla bir ayarı bozma riski olmadan kontrol yapabilirsiniz.\n\nKontrol için ajansın raporundaki tarih aralığını aynen seçin ve Dönüşümler ile Maliyet sütunlarına bakın. Meta tarafında Reklam Yöneticisi'nde aynı tarih aralığını ve aynı kampanyayı seçip Sonuçlar ve harcanan tutar satırını karşılaştırın. Son günlerin verisi gecikmeli kesinleştiği için birkaç gün sonra yapılan kontrolde küçük farklar görmeniz normaldir.\n\nHesap ajansın adına açıldıysa durum farklıdır: Rakamları ancak ajansın gösterdiği kadarıyla görürsünüz ve ajansla yollarınızı ayırdığınızda geçmiş veriye ulaşamayabilirsiniz. Bağımsız kontrol imkânı için hesabın işletme adına olması bu yüzden önemlidir."
+    },
+    {
+      "heading": "Rapordan sonra ajansa sorulacak 5 soru",
+      "body": "Raporu okuduktan sonra şu beş soru, rakamların ne anlattığını netleştirmek için yeterlidir:\n\n1. Bu ay \"dönüşüm\" ya da \"sonuç\" olarak tam olarak neyi saydınız ve bu geçen ayla aynı mı? Tanım değiştiyse iki ay karşılaştırılamaz.\n2. Rapor hangi tarih aralığını kapsıyor ve ayın son günlerinin verisi kesinleşti mi?\n3. Arama terimlerinde hangi alakasız aramaları gördünüz, hangilerini hariç tuttunuz?\n4. Reklam platformuna giden medya bütçesi ile hizmet bedeli raporda ve faturada ayrı ayrı nerede yazıyor?\n5. Gelecek ay neyi değiştiriyorsunuz ve bu değişikliğin işe yarayıp yaramadığını hangi satırdan anlayacağız?\n\nBu soruların amacı ajansı sıkıştırmak değil; iki tarafın aynı rakama aynı anlamı vermesini sağlamak. İyi hazırlanmış bir rapor bu soruların çoğunu zaten cevaplıyor olmalıdır."
+    },
+    {
+      "heading": "Raporda uyarı işareti sayılacak durumlar",
+      "body": "Aşağıdaki durumlar tek başına kötü niyet göstermez, ama her biri açıklama istemeniz için yeterli sebeptir:\n\n- Raporda yalnızca gösterim, erişim, tıklama ve beğeni var; arama, mesaj, form ya da satış sayısı hiç yok.\n- \"Dönüşüm\" ya da \"sonuç\" olarak neyin sayıldığı yazmıyor ya da her ay değişiyor.\n- Raporun hangi tarihleri kapsadığı belirtilmemiş.\n- Kendi erişiminizle baktığınızda gördüğünüz rakam rapordakiyle tutmuyor ve farkın açıklaması yok.\n- Google Ads'teki \"Tüm dönş.\" sütunu \"Dönüşümler\" gibi sunuluyor.\n- Reklam harcaması ile ajans hizmet bedeli tek bir kalem olarak yazılmış; reklama gerçekte ne kadar harcandığını göremiyorsunuz.\n\nBu işaretlerden birini gördüğünüzde soruyu yazılı sorun ve cevabı bir sonraki raporla karşılaştırın."
+    },
+    {
+      "heading": "Serdivan Reklam Ajansı olarak raporu nasıl hazırlıyoruz?",
+      "body": "Serdivan Reklam Ajansı, Sakarya merkezli Google Partner ajans Plus Dijital'in Serdivan'a odaklanan yerel markasıdır. Sakarya reklam ajansı olarak çalıştığımız işletmelerde reklam hesapları ve veriler işletmenin adına açılır; böylece yukarıda anlattığımız kontrolü istediğiniz zaman kendiniz yapabilirsiniz.\n\nMedya bütçesi ile hizmet bedelini ayrı raporluyoruz. Hesapları haftalık kontrol ediyor, ayda bir rapor sunuyoruz; sonuç getirmeyen kalemleri kesip bütçeyi işe yarayan tarafa kaydırıyoruz. Uzun vadeli sözleşme zorunluluğu yok. Kimse belirli bir müşteri sayısı garanti edemez; biz de etmiyoruz.\n\nElinizdeki raporu birlikte okumak isterseniz 0501 614 54 54 numaralı telefondan ya da info@serdivanreklamajansi.com adresinden bize ulaşabilirsiniz."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Reklam raporunda en önemli rakam hangisi?",
+      "answer": "En önemli rakam, reklamdan işletmenize gelen arama, WhatsApp mesajı, form, randevu ya da satış sayısı ve bunların her birinin maliyetidir. Gösterim, erişim, tıklama ve beğeni reklamın kaç kişiye ulaştığını gösterir ama kaç müşteri getirdiğini göstermez. Raporun ilk sayfasında toplam harcama, işe yarayan işlem sayısı ve birim maliyet yan yana durmalıdır."
+    },
+    {
+      "question": "Meta raporundaki \"sonuç\" müşteri sayısı mı?",
+      "answer": "Hayır. Meta'nın tanımına göre sonuç, reklamın seçilen hedef ve ayarlara göre elde ettiği çıktı sayısıdır ve hedef değişince sayılan şey de değişir. Mesaj hedefli bir kampanyada sonuç başlatılan sohbet olabilir, etkileşim hedefli bir kampanyada beğeni olabilir. Gerçek müşteri sayısını görmek için bu rakamı kendi rezervasyon, randevu ya da satış kaydınızla karşılaştırmanız gerekir."
+    },
+    {
+      "question": "Google Ads'teki \"Dönüşümler\" ile \"Tüm dönüşümler\" arasındaki fark nedir?",
+      "answer": "Google Ads Yardım Merkezi'ne göre Dönüşümler sütunu yalnızca birincil olarak işaretlenen işlemleri sayar. Tüm dönüşümler sütunu ise birincil ve ikincil işlemlerin yanında görüntüleme sonrası dönüşüm gibi başka kaynakları da içerir, bu yüzden daha büyük görünür. İşletmenizin asıl hedefini görmek için Dönüşümler sütununa ve ona bağlı Maliyet / dönş. satırına bakın."
+    },
+    {
+      "question": "Google ve Instagram raporundaki müşteri sayılarını toplayabilir miyim?",
+      "answer": "Toplamamanız daha doğru olur. Google Ads Yardım Merkezi, Talep Yaratma kampanyalarını anlatan sayfasında, diğer platformların görüntüleme sonrası dönüşümleri raporlarında sıklıkla öne çıkardığını, Google'ın ise bunları ana Dönüşümler sütununda varsayılan olarak saymadığını belirtir; ilişkilendirme kuralları da farklıdır. Instagram'da reklamı görüp sonra Google'dan arayan bir kişi iki raporda da görünebilir. Her raporu ayrı okuyun, toplam başarıyı kendi defterinizdeki müşteri sayısıyla ölçün."
+    },
+    {
+      "question": "Ajansın raporu ile reklam panelindeki rakam neden tutmuyor?",
+      "answer": "En sık neden farklı tarih aralığı ya da farklı sütundur. Google Ads Yardım Merkezi'ne göre ana dönüşüm sütunları tıklamanın yapıldığı güne yazılır ve raporlama 24-48 saat gecikebilir; ayın son günlerinin rakamı sonradan değişebilir. Meta da harcama ve erişimi tahmini ölçüm olarak işaretler. Fark sürüyorsa ajanstan hangi tarih aralığını ve hangi sütunu kullandığını yazılı isteyin."
+    },
+    {
+      "question": "Reklam hesabıma ajansa sormadan nasıl bakabilirim?",
+      "answer": "Hesap sizin adınıza açıldıysa Google Ads'te kendinize Salt okuma erişimi tanımlatabilirsiniz. Google Ads Yardım Merkezi'ne göre bu düzey kampanyaları görmeye ve rapor almaya izin verir, düzenlemeye izin vermez. Meta'da Reklam Yöneticisi'nde aynı tarih aralığını seçip rakamlara bakabilirsiniz. Hesap ajans adına açıldıysa bağımsız kontrol imkânınız sınırlı kalır."
+    }
+  ],
+  "coverImage": "",
+  "publishedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "authorName": "Serdivan Reklam Ajansı Ekibi"
+}
